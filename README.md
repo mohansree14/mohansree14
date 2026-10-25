@@ -3,13 +3,13 @@
 </a>
 
 <p align="center">
-  <a href="https://mohansree14.github.io"><img src="https://img.shields.io/badge/🪐_Enter_my_3D_portfolio-7c5cff?style=for-the-badge" alt="Enter my 3D portfolio"/></a>
+  <a href="https://mohansree14.github.io"><img src="https://img.shields.io/badge/🏙️_Enter_my_3D_AI_City-7c5cff?style=for-the-badge" alt="Enter my 3D AI City"/></a>
   <a href="https://www.linkedin.com/in/mohansree-vijyakumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://mohansree.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:mohansreevijayakumar@gmail.com"><img src="https://img.shields.io/badge/Email-22d3ee?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center"><sub>☝️ The badge opens a real-time 3D world where every planet is part of my work. Drag, zoom, and click to explore.</sub></p>
+<p align="center"><sub>☝️ Opens a 3D neon city of my work: every building is a role, project or skill. Fly around with WASD and click to explore.</sub></p>
 
 ---
 
