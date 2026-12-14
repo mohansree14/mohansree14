@@ -31,6 +31,9 @@
 
 ### 🪐 Featured projects
 
+🔐 **[SentinelAI: real-time security log copilot](https://github.com/mohansree14/sentinel-ai)**<br>
+<sub>Isolation Forest screens live logs; a LangGraph agent triages each alert with RAG (pgvector) and MCP tools, behind a prompt-injection guard, and only a policy node can block an IP. A CI eval gate scores every change: attack type 1.00, injection resistance 0.92, detector IP recall 1.00. Prometheus, Grafana and Langfuse tracing; deployed on AWS (Terraform, ECS Fargate) and Kubernetes.</sub>
+
 | | |
 |---|---|
 | 📈 **[Bayesian Deep Learning Forecasting](https://github.com/mohansree14/Bayesian-Deep-Learning-for-Probabilistic-Financial-Forecasting)**<br><sub>Pyro VI and MC Dropout vs LSTM/Transformer, scored on calibration as well as accuracy</sub> | 🤖 **[Multi-Agent Sourcing Agent](https://github.com/mohansree14/linkedin_sourcing_agent)**<br><sub>FastAPI, Gemini and OpenAI tool calling · Runner-up, Synapse AI Hackathon</sub> |
