@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/mohansree-vijyakumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://mohansree.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:mohansreevijayakumar@gmail.com"><img src="https://img.shields.io/badge/Email-22d3ee?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=mohansree14&label=Profile%20views&color=7c5cff&style=for-the-badge" alt="Profile views"/>
 </p>
 
 <p align="center"><sub>☝️ Opens a 3D neon city of my work: every building is a role, project or skill. Fly around with WASD and click to explore.</sub></p>
