@@ -16,7 +16,7 @@
 
 ### 🧠 Now
 
-- **Leading a four-person AI team** at Workforce Training & Development, building an agentic GenAI system on OpenAI and Gemini.
+- **Leading a  AI team** at Workforce Training & Development, building an agentic GenAI system on OpenAI and Gemini.
 - **Fixing autograd in [Kornia](https://github.com/kornia/kornia)**, the PyTorch computer-vision library (~10k ★). [**19 merged PRs**](https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3Amohansree14+is%3Amerged), including [#4184](https://github.com/kornia/kornia/pull/4184), which closed a bug open since 2021.
 - **MSc Artificial Intelligence, University of Surrey.** Distinction for a published dissertation on GNNs for Alzheimer's prediction from scRNA-seq data.
 
